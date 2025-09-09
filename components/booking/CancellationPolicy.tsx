@@ -1,5 +1,3 @@
-// components/booking/CancellationPolicy.tsx
-
 const CancellationPolicy = () => (
   <div className="mt-6 bg-white p-6 shadow-md rounded-lg">
     <h2 className="text-xl font-semibold">Cancellation Policy</h2>
